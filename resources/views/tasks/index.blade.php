@@ -10,7 +10,7 @@
     @else
         <ul>
             @foreach($tasks as $task)
-                <li><a href="{{ route('tasks.show', $task->id) }}">{{ $task->title }} - {{ $task->is_completed ? 'Completed' : 'Pending' }}</a></li>
+                <li><a href="{{ route('tasks.show', $task) }}">{{ $task->title }} - {{ $task->is_completed ? 'Completed' : 'Pending' }}</a></li>
             @endforeach
         </ul>
     @endif

@@ -7,9 +7,9 @@
     <p>{{ $task->description }}</p>
     <p>Status: {{ $task->is_completed ? 'Completed' : 'Pending' }}</p>
     <a href="{{ route('tasks.index') }}">Back to Task List</a>
-    <a href="{{ route('tasks.edit', $task->id) }}">Edit Task</a>
+    <a href="{{ route('tasks.edit', $task) }}">Edit Task</a>
     <form 
-        action="{{ route('tasks.destroy', $task->id) }}" 
+        action="{{ route('tasks.destroy', $task) }}" 
         method="POST" 
         style="display:inline;"
         onsubmit="return confirm('Do you really want to delete this task?');"
